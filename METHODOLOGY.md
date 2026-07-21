@@ -31,6 +31,4 @@ The transcript was reviewed for:
 | Pulte | ~$14B | $14.3B | 10-K, FY ended Dec 31, 2006 |
 | Toll Brothers | ~$6B | $5.79B | 10-K, FY ended Oct 31, 2006 |
 
-## Missing evidence
-
-The transcript references a Zillow listing comparison across states and a Google Trends analysis showing Tuscan search interest declining relative to farmhouse interest. The URLs, exported data, search terms, date ranges, and screenshots for those comparisons were not available for inclusion. Those rows have been omitted from this release.
+ release.
