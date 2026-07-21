@@ -1,0 +1,33 @@
+item_type,item,category,geography_or_context,time_period,transcript_description,evidence,verification_status
+design_element,Tuscan kitchen,Interior,National examples described,2000-2008,Central aesthetic label,Documentary transcript,Sourced - Documentary transcript
+design_element,Giant foyer,Architecture,Suburban houses,2000-2008,Oversized entry space,Documentary transcript,Sourced - Documentary transcript
+design_element,Wrought-iron staircase,Architecture,Suburban houses,2000-2008,Ornamental iron status cue,Documentary transcript,Sourced - Documentary transcript
+design_element,Decorative grapes,Decor,Kitchen and home decor,2000-2008,Vineyard imagery,Documentary transcript,Sourced - Documentary transcript
+"design_element","Rooster decor","Decor","Kitchen","2000-2008","Plates, clocks, signs, cookie jars, countertops","Documentary transcript","Sourced - Documentary transcript"
+design_element,Beige walls,Interior,Suburban houses,2000-2008,Common color palette,Documentary transcript,Sourced - Documentary transcript
+design_element,Dark cherry cabinets,Interior,Kitchen,2000-2008,Repeated cabinet finish,Documentary transcript,Sourced - Documentary transcript
+design_element,Granite countertops,Interior,Kitchen,2000-2008,Repeated material,Documentary transcript,Sourced - Documentary transcript
+design_element,Travertine tile,Interior,Kitchen and floors,2000-2008,Repeated material,Documentary transcript,Sourced - Documentary transcript
+design_element,Heavy iron fixtures,Interior,Suburban houses,2000-2008,Repeated fixture style,Documentary transcript,Sourced - Documentary transcript
+design_element,Fake stone,Exterior/interior,Suburban houses,2000-2008,Mass-produced luxury cue,Documentary transcript,Sourced - Documentary transcript
+design_element,Textured stucco,Exterior,Suburban houses,2000-2008,Mediterranean visual cue,Documentary transcript,Sourced - Documentary transcript
+design_element,Arches,Architecture,Suburban houses,2000-2008,Repeated structural/decorative cue,Documentary transcript,Sourced - Documentary transcript
+design_element,Columns,Architecture,Suburban houses,2000-2008,Repeated status cue,Documentary transcript,Sourced - Documentary transcript
+design_element,Decorative beams,Interior,Suburban houses,2000-2008,Old-world cue,Documentary transcript,Sourced - Documentary transcript
+"company","D.R. Horton","Homebuilder","United States","2006","$14.76B revenue FY2006 (ended Sep 30 2006); transcript approximated $11B","SEC 10-K FY2006","Verified - SEC annual report"
+company,Lennar,Homebuilder,United States,2006,$16.27B revenue FY2006 (ended Nov 30 2006); transcript approximated $16B,SEC 10-K FY2006,Verified - SEC annual report
+company,Pulte,Homebuilder,United States,2006,$14.3B revenue FY2006; transcript approximated $14B,SEC 10-K FY2006,Verified - SEC annual report
+"company","Toll Brothers","Homebuilder","United States","2006","$5.79B revenue FY2006; transcript approximated $6B","SEC 10-K FY2006","Verified - SEC annual report"
+platform,HGTV,Television network,United States,Housing boom era,Described as a major aesthetic amplifier,Documentary transcript,Sourced - Documentary transcript
+location,Florida,State,United States,2000-2008,Named as example market,Documentary transcript,Sourced - Documentary transcript
+location,Texas,State,United States,2000-2008,Named as example market,Documentary transcript,Sourced - Documentary transcript
+location,Arizona,State,United States,2000-2008,Named as example market,Documentary transcript,Sourced - Documentary transcript
+location,Georgia,State,United States,2000-2008,Named as example market,Documentary transcript,Sourced - Documentary transcript
+location,Nevada,State,United States,2000-2008,Named as example market,Documentary transcript,Sourced - Documentary transcript
+location,Ohio,State,United States,2000-2008,Named as example market,Documentary transcript,Sourced - Documentary transcript
+location,California,State,United States,2000-2008,Named as example market,Documentary transcript,Sourced - Documentary transcript
+trend,Tuscan mom aesthetic,Design trend,United States,2000-2008,Transcript label for suburban Tuscan interiors,Documentary transcript,Sourced - Documentary transcript
+trend,McMansion,Architecture/culture,United States,Post-boom association,Used as a later negative label,Documentary transcript,Sourced - Documentary transcript
+trend,Millennial gray,Design trend,United States,After Tuscan decline,Replacement mass aesthetic,Documentary transcript,Sourced - Documentary transcript
+trend,Farmhouse,Design trend,United States,After Tuscan decline,Replacement mass aesthetic,Documentary transcript,Sourced - Documentary transcript
+trend,Modern farmhouse,Design trend,United States,After Tuscan decline,Replacement mass aesthetic,Documentary transcript,Sourced - Documentary transcript
